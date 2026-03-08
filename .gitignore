@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Screenshots (optional - remove # if you don't want to upload screenshots)
+# 3_Arducam_Cameras/Screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
